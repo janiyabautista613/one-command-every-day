@@ -1,0 +1,1 @@
+A few times a week, a hotfix lands mid-feature: `git worktree add ../hotfix main` opens a second checkout beside your work — fix it and ship without stashing, switching branches, or rebuilding.
